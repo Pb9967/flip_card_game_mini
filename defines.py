@@ -1,0 +1,53 @@
+"""游戏常量配置"""
+
+# 窗口
+SCREEN_WIDTH = 820
+SCREEN_HEIGHT = 620
+FPS = 60
+
+# 卡牌网格
+GRID_ROWS = 3
+GRID_COLS = 6
+TOTAL_CARDS = GRID_ROWS * GRID_COLS  # 18
+TOTAL_PAIRS = TOTAL_CARDS // 2       # 9
+
+# 卡牌尺寸与间距
+CARD_WIDTH = 100
+CARD_HEIGHT = 120
+CARD_MARGIN = 16
+
+# 延迟
+FLIP_BACK_DELAY_MS = 900  # 不匹配时翻回延迟(ms)
+
+# 颜色
+COLOR_BG = (30, 39, 56)
+COLOR_CARD_BACK = (55, 66, 89)
+COLOR_CARD_BACK_INNER = (69, 83, 111)
+COLOR_CARD_FRONT = (236, 240, 241)
+COLOR_CARD_MATCHED = (39, 174, 96)
+COLOR_CARD_BORDER = (100, 120, 150)
+COLOR_TEXT = (236, 240, 241)
+COLOR_TEXT_DARK = (44, 62, 80)
+COLOR_BUTTON = (108, 92, 231)
+COLOR_BUTTON_HOVER = (130, 116, 255)
+COLOR_GOLD = (255, 215, 0)
+COLOR_SILVER = (192, 192, 192)
+COLOR_BRONZE = (205, 127, 50)
+COLOR_INPUT_BG = (240, 243, 245)
+COLOR_INPUT_BORDER = (108, 92, 231)
+
+# 卡牌图案颜色 (9 种)
+SYMBOL_COLORS = [
+	(231, 76, 60),    # 0 红
+	(46, 204, 113),   # 1 绿
+	(52, 152, 219),   # 2 蓝
+	(155, 89, 182),   # 3 紫
+	(241, 196, 15),   # 4 黄
+	(230, 126, 34),   # 5 橙
+	(26, 188, 156),   # 6 青
+	(211, 84, 0),     # 7 深橙
+	(41, 128, 185),   # 8 深蓝
+]
+
+# 排行榜文件
+LEADERBOARD_FILE = 'flip_card_leaderboard.json'
